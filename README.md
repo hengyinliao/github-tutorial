@@ -1,3 +1,4 @@
+```md
 ## github-tutorial
 Hello! This is the testing repo for 599 where students will submit their test branch 🚀
 
@@ -11,4 +12,13 @@ Please follow the steps below:
 6. Commit changes
 7. Push Changes to remote origin
 8. Take a screenshot of your GitHub forked repo with your README and **submit on Canvas to recieve a participation grade**
+```
+# Mapping Climate Vulnerability Across UBC Neighbourhoods
 
+## Description:
+This project explores the use of a LiDAR-based 3D shade model (using look-up-table ray-tracing approach) to improve shade simulation model accuracy in UBC neighbourhoods, and compared to traditional 2D hillshade models. By mapping shade against social equity indicators, the study aims to identify disparities in access to cooling infrastructure and highlight priority areas for climate adaptation. The findings will contribute to advancing campus sustainability, promoting social equity, and providing a protocol for neighborhood tree shade mapping practices.
+
+![Image](image.png) 
+*Note.* From *Shade Mapping for Neighbourhood Climate Adaptation and Community Wellbeing*, by C. Wang, prepared for UBC Campus & Community Planning, Figure 1.
+## Contact
+Hengyin Liao (hengyinl@student.ubc.ca)
